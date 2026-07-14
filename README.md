@@ -23,6 +23,7 @@
 - [Living Well on the Spectrum: How to Use Your Strengths to Meet the Challenges of Asperger Syndrome/High-Functioning Autism](https://www.goodreads.com/book/show/9245294-living-well-on-the-spectrum)
 Explains traits in detail and offers strategies for various aspects of life skills and domains of functioning
 - [Aspergers Survival Guide](https://www-users.cs.york.ac.uk/alistair/survival/survival.pdf) A short read with basic tips and coping strategies
+- [The Autism Skills Handbook](https://autism-skills.com/book/) A practical, systems-led guide for families and professionals covering functional communication, play, routines, school readiness, and independence.
 
 ## :office: Organizations
 
